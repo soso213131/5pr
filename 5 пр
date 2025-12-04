@@ -1,0 +1,55 @@
+# -------- Імпорти 10 бібліотек --------
+import numpy as np
+import pandas as pd
+import requests
+import matplotlib.pyplot as plt
+import json
+import math
+import random
+import datetime
+import statistics
+import os
+
+
+# -------- Використання 5 бібліотек у try-блоках --------
+
+# 1. numpy
+try:
+    arr = np.array([1, 2, 3, 4])
+    print("Numpy sum:", np.sum(arr))
+except Exception as e:
+    print("Numpy error:", e)
+
+
+# 2. pandas
+try:
+    df = pd.DataFrame({"A": [1, 2], "B": [3, 4]})
+    print("Pandas DataFrame:\n", df)
+except Exception as e:
+    print("Pandas error:", e)
+
+
+# 3. requests
+try:
+    response = requests.get("https://httpbin.org/get")
+    print("Requests status:", response.status_code)
+except Exception as e:
+    print("Requests error:", e)
+
+
+# 4. matplotlib
+try:
+    plt.plot([1, 2, 3], [4, 5, 6])
+    plt.title("Test Plot")
+    plt.savefig("plot.png")  # Зберігаємо графік, щоб не відкривався
+    print("Matplotlib: графік збережено")
+except Exception as e:
+    print("Matplotlib error:", e)
+
+
+# 5. statistics
+try:
+    mean_val = statistics.mean([10, 20, 30])
+    print("Statistics mean:", mean_val)
+except Exception as e:
+    print("Statistics error:", e)
